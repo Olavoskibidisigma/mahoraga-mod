@@ -1,0 +1,11 @@
+{
+  "wheelturn": {
+    "subtitle": "subtitles.wheelturn",
+    "sounds": [
+      {
+        "name": "mahoraga_mod:spinning-reel-27903_brgf2kqo",
+        "stream": false
+      }
+    ]
+  }
+}

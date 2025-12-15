@@ -1,0 +1,20 @@
+{
+  "gamerule.canAdaptToBlockBreaking.description": "Can players adapt to breaking blocks?",
+  "advancements.eight_handles.descr": "It\u0027s going to cost a bit of gold",
+  "gamerule.keepGoldenWheel.description": "Will spawn the wheel in your inventory when respawning if you were wearing it when you died.",
+  "gamerule.canAdaptUnarmedDamage": "Unarmed damage adaptation",
+  "gamerule.keepGoldenWheel": "Keep Eight-Handled Wheel on death?",
+  "subtitles.wheelturn": "Wheel turning",
+  "advancements.with_this_sacred_treasure.descr": "Gain the ability to adapt to any and all phenomena",
+  "item.mahoraga_mod.wheel_helmet": "Sacred Treasure: 8 Handled Dharmachakra",
+  "item.mahoraga_mod.wheel_boots": "Wheel Boots",
+  "gamerule.keepAdaptationsOnDeath": "Keep adaptations on death?",
+  "advancements.with_this_sacred_treasure.title": "With This Sacred Treasure...",
+  "gamerule.canAdaptUnarmedDamage.description": "Can players gain damage adaptations on item/unarmed attacks?",
+  "item.mahoraga_mod.wheel_leggings": "Wheel Leggings",
+  "item.mahoraga_mod.wheel_chestplate": "Wheel Chestplate",
+  "advancements.eight_handles.title": "Divine General\u0027s Eight-Handled Wheel",
+  "gamerule.keepAdaptationsOnDeath.description": "Will an adadpted player keep all accumulated adaptations when they die? (Not recommended)",
+  "key.mahoraga_mod.toggle_adapt": "Toggle Blocks/Unarmed(sneak) adapt",
+  "gamerule.canAdaptToBlockBreaking": "Block-Breaking Adaptations"
+}

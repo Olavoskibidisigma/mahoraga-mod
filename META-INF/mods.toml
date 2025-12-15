@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[52.1.8,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="mahoraga_mod"
+version="1.0.8"
+displayName="Mahoraga Mod"
+credits="Created using mod maker MCreator - https://mcreator.net/about"
+displayURL="https://mcreator.net"
+logoFile="logo.png"
+authors="Ranckor"
+description="Adds an eight-handled helmet that allows the player to adapt to any and all phenomena."
+
+[[dependencies.mahoraga_mod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+
+
+[[dependencies.mahoraga_mod]]
+    modId="geckolib"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.mahoraga_mod]]
+    modId="JEI"
+    mandatory=false
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
